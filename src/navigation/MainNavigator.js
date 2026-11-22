@@ -3,16 +3,13 @@ import DrawerContent from './DrawerContent';
 import DailyRemindersScreen from '../screens/DailyRemindersScreen';
 import ExerciseDetailScreen from '../screens/ExerciseDetailScreen';
 import FitnessReportsScreen from '../screens/FitnessReportsScreen';
+import FavouritesScreen from '../screens/FavouritesScreen';
 import HomeScreen from '../screens/HomeScreen';
 import PlaceholderScreen from '../screens/PlaceholderScreen';
 import SettingsScreen from '../screens/SettingsScreen';
 import { useAppTheme } from '../hooks/useAppTheme';
 
 const Drawer = createDrawerNavigator();
-
-const FavouritesScreen = () => (
-  <PlaceholderScreen title="My Favourites" message="Your favourite workouts will appear here." />
-);
 
 function MainDrawer() {
   const { colors } = useAppTheme();
