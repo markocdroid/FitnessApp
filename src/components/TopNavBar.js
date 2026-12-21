@@ -12,7 +12,7 @@ export default function TopNavBar({ title, titleColor, menuColor }) {
 
   return (
     <View style={styles.container}>
-      <Image source={require('../../assets/icon.png')} style={styles.logo} resizeMode="contain" />
+      <Image source={require('../../assets/android-icon-foreground.png')} style={styles.logo} resizeMode="contain" />
       <Text style={[styles.title, titleColor ? { color: titleColor } : null]} numberOfLines={1}>
         {title}
       </Text>

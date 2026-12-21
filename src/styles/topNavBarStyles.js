@@ -9,8 +9,8 @@ export const topNavBarStyles = (COLORS) => StyleSheet.create({
     paddingTop: 12,
   },
   logo: {
-    width: 36,
-    height: 36,
+    width: 66,
+    height: 66,
   },
   title: {
     flex: 1,
