@@ -13,6 +13,7 @@ export const authStyles = (COLORS) => StyleSheet.create({
   },
   logo: {
     width: 90,
+    borderRadius:20,
     height: 90,
     alignSelf: 'center',
     marginBottom: 40,
